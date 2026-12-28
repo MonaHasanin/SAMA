@@ -1,0 +1,51 @@
+/* SAMA Performance V2 — reserve homepage layout before JS */
+body.salla-1298199463.index {
+  --sama-hero-reserve:clamp(350px,35vw,520px);
+  --sama-cat-reserve:262px;
+  --sama-home-gap:56px;
+}
+body.salla-1298199463.index #main-content {
+  display:flex;flex-direction:column;align-items:stretch;
+}
+body.salla-1298199463.index #main-content>section[component-id="854076693"] {
+  order:1;
+}
+html:not(.sama-v2-failed) body.salla-1298199463.index:not(.sama-v2-home) #main-content>section[component-id="854076693"]:not([hidden]) {
+  min-block-size:calc(var(--sama-hero-reserve) + var(--sama-cat-reserve) + var(--sama-home-gap));
+}
+html.sama-v2-loading body.salla-1298199463.index:not(.sama-v2-home) #main-content:not(:has(>section[component-id="854076693"]))::before {
+  content:"";order:1;display:block;width:calc(100% - 40px);
+  max-width:1440px;margin:28px auto;border-radius:14px;background:#f3f7f4;
+  min-block-size:calc(var(--sama-hero-reserve) + var(--sama-cat-reserve) + var(--sama-home-gap));
+}
+body.salla-1298199463.index #main-content>section[component-id="678597087"] {order:3}
+body.salla-1298199463.index #main-content>section[component-id="111956600"] {order:6}
+body.salla-1298199463.index #main-content>section[component-id="1760506200"] {order:7}
+body.salla-1298199463.index #main-content>section[component-id="1130676719"] {order:8}
+body.salla-1298199463.index #main-content>section:is([component-id="364698343"],[component-id="1986191848"]) {order:20}
+body.salla-1298199463.index #sama-v2-hero {min-block-size:var(--sama-hero-reserve)}
+body.salla-1298199463.index #sama-v2-categories {min-block-size:var(--sama-cat-reserve)}
+body.salla-1298199463.index #sama-v2-hero .sama-v2-art {aspect-ratio:1.15;min-height:0}
+body.salla-1298199463.index #sama-v2-hero .sama-v2-art img {width:100%;height:100%;object-fit:contain}
+@media(max-width:1023px){
+  body.salla-1298199463.index {
+    --sama-hero-reserve:420px;
+    --sama-cat-reserve:300px;
+  }
+}
+@media(max-width:767px){
+  body.salla-1298199463.index {
+    --sama-hero-reserve:366px;
+    --sama-cat-reserve:295px;
+    --sama-home-gap:44px;
+  }
+}
+@media(max-width:360px){
+  body.salla-1298199463.index {
+    --sama-hero-reserve:430px;
+    --sama-cat-reserve:360px;
+  }
+}
+@media(max-width:359px){
+  body.salla-1298199463.index {--sama-hero-reserve:500px;--sama-cat-reserve:445px}
+}
